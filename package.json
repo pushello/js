@@ -1,0 +1,39 @@
+{
+  "name": "@pushello/js",
+  "version": "1.0.0",
+  "description": "Pushello for web browsers — register a browser for Web Push notifications, subscribe it to interests and link it to your user ids",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pushello/js.git"
+  },
+  "homepage": "https://www.pushello.com/developers/",
+  "author": "Pushello",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./*.js": "./*.js",
+    "./package.json": "./package.json"
+  },
+  "main": "./index.js",
+  "scripts": {
+    "publish:npm": "npm publish --access public",
+    "publish:repo": "node scripts/publishRepo.mjs",
+    "test": "vitest run --config ../../shell/notification-contracts/vitest.config.js"
+  },
+  "files": [
+    "*.js"
+  ],
+  "keywords": [
+    "pushello",
+    "push-notifications",
+    "web-push",
+    "push",
+    "notifications",
+    "service-worker",
+    "browser"
+  ],
+  "devDependencies": {
+    "vitest": "catalog:"
+  }
+}
